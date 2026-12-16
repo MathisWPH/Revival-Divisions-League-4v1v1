@@ -1,6 +1,6 @@
 {
 	"Name": "RDL 4v1v1",
-	"Version": 1797463822,
+	"Version": 1797464732,
 	"MaxPerkRepetition": 1,
 	"GlobalNotes": "Killers may only run 1 perk.\nSurvivors may only run 2 perks per build.",
 	"Tiers": [
@@ -257,7 +257,7 @@
 		},
 		{
 			"Name": "The Shape",
-			"KillerNotes": "The killer may not stalk survivors before the chase begins.",
+			"KillerNotes": "The Shape may not stalk survivors before the chase begins.",
 			"IsDisabled": false,
 			"Map": [
 				"54"
@@ -546,7 +546,7 @@
 		},
 		{
 			"Name": "The Nightmare",
-			"KillerNotes": "",
+			"KillerNotes": "The Nightmare must put all survivors into Sleep before starting any chase. Survivors may use Alarm Clocks mid-chase.",
 			"IsDisabled": false,
 			"Map": [
 				"33"
@@ -838,7 +838,7 @@
 		},
 		{
 			"Name": "The Plague",
-			"KillerNotes": "",
+			"KillerNotes": "The Plague may not infect any tile or survivor before starting a chase. Any subsequent chase must not begin before all tiles lose infection. The Plague may make use of Corrupt Pools mid-chase. Survivors may cure mid-chase.",
 			"IsDisabled": false,
 			"Map": [
 				"42"
@@ -898,7 +898,7 @@
 		},
 		{
 			"Name": "The Ghost Face",
-			"KillerNotes": "",
+			"KillerNotes": "The Ghost Face may not stalk any survivor before beginning a chase.",
 			"IsDisabled": false,
 			"Map": [
 				"20"
@@ -1014,7 +1014,7 @@
 		},
 		{
 			"Name": "The Oni",
-			"KillerNotes": "",
+			"KillerNotes": "The Oni may keep all progress of his Blood Fury and carry it into any subsequent chase.",
 			"IsDisabled": false,
 			"Map": [
 				"0"
@@ -1470,7 +1470,7 @@
 		},
 		{
 			"Name": "The Artist",
-			"KillerNotes": "",
+			"KillerNotes": "The Artist may not place down Crows before starting a chase.",
 			"IsDisabled": false,
 			"Map": [
 				"5"
@@ -1978,7 +1978,7 @@
 		},
 		{
 			"Name": "The Unknown",
-			"KillerNotes": "",
+			"KillerNotes": "The Unknown may not fear any survivor before a chase begins.",
 			"IsDisabled": false,
 			"Map": [
 				"8"
@@ -2040,7 +2040,7 @@
 		},
 		{
 			"Name": "The Lich",
-			"KillerNotes": "",
+			"KillerNotes": "Survivors may loot Lich chests mid-chase.",
 			"IsDisabled": false,
 			"Map": [
 				"49"
@@ -2226,7 +2226,7 @@
 		},
 		{
 			"Name": "The Ghoul",
-			"KillerNotes": "",
+			"KillerNotes": "The Ghoul must wait for Enraged Mode to run out before starting any subsequent chase.",
 			"IsDisabled": false,
 			"Map": [
 				"49"
@@ -2567,7 +2567,7 @@
 		},
 		{
 			"Name": "The Terrifier",
-			"KillerNotes": "",
+			"KillerNotes": "The Terrifier may not start a chase with a Toy already equipped.",
 			"IsDisabled": false,
 			"Map": [
 				"54"
