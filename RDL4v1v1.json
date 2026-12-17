@@ -1,6 +1,6 @@
 {
 	"Name": "RDL 4v1v1",
-	"Version": 1797464732,
+	"Version": 1797545488,
 	"MaxPerkRepetition": 1,
 	"GlobalNotes": "Killers may only run 1 perk.\nSurvivors may only run 2 perks per build.",
 	"Tiers": [
@@ -9,12 +9,12 @@
 			"SurvivorIndvPerkBans": [
 				"43",
 				"303",
+				"76",
 				"112",
 				"260",
 				"124"
 			],
 			"KillerIndvPerkBans": [
-				"315",
 				"188",
 				"256",
 				"211",
@@ -143,7 +143,7 @@
 		},
 		{
 			"Name": "The Hillbilly",
-			"KillerNotes": "",
+			"KillerNotes": "The Hillbilly must wait for Overdrive to run out before starting any subsequent chase.",
 			"IsDisabled": false,
 			"Map": [
 				"7"
@@ -731,7 +731,10 @@
 				0
 			],
 			"AntiFacecampPermitted": false,
-			"KillerIndvPerkBans": [],
+			"KillerIndvPerkBans": [
+				"135",
+				"142"
+			],
 			"KillerComboPerkBans": [],
 			"SurvivorIndvPerkBans": [
 				"58",
@@ -838,7 +841,7 @@
 		},
 		{
 			"Name": "The Plague",
-			"KillerNotes": "The Plague may not infect any tile or survivor before starting a chase. Any subsequent chase must not begin before all tiles lose infection. The Plague may make use of Corrupt Pools mid-chase. Survivors may cure mid-chase.",
+			"KillerNotes": "The Plague may not infect any tile or survivor before starting a chase. Any subsequent chase must not begin before all tiles lose infection. The Plague may make use of Corrupt Pools mid-chase. Survivors may cure mid-chase. If Corrupt Purge is active at the end of a chase, the Plague must wait for it to run out before any subsequent chase begins.",
 			"IsDisabled": false,
 			"Map": [
 				"42"
@@ -1014,10 +1017,10 @@
 		},
 		{
 			"Name": "The Oni",
-			"KillerNotes": "The Oni may keep all progress of his Blood Fury and carry it into any subsequent chase.",
+			"KillerNotes": "The Oni may keep all progress of his Blood Fury and carry it into any subsequent chase. If the Oni gets a down during Blood Fury, he may pick up the survivor at the end of the chase to keep his progress as well. The Oni may not wait for an unreasonable amount of time for his power to passively charge.",
 			"IsDisabled": false,
 			"Map": [
-				"0"
+				"12"
 			],
 			"BalanceTiers": [
 				0
@@ -1197,7 +1200,11 @@
 				0
 			],
 			"AntiFacecampPermitted": false,
-			"KillerIndvPerkBans": [],
+			"KillerIndvPerkBans": [
+				"135",
+				"142",
+				"159"
+			],
 			"KillerComboPerkBans": [],
 			"SurvivorIndvPerkBans": [],
 			"SurvivorComboPerkBans": [],
@@ -1410,7 +1417,7 @@
 		},
 		{
 			"Name": "The Cenobite",
-			"KillerNotes": "",
+			"KillerNotes": "The fourth chaser must pick up the box at the beginning of the trial and hold onto it until it is their turn, then solve the box before starting their chase.",
 			"IsDisabled": false,
 			"Map": [
 				"54"
@@ -1577,7 +1584,7 @@
 		},
 		{
 			"Name": "The Dredge",
-			"KillerNotes": "The survivor must start the chase standing inside one of the two door frames while the killer touches the red circle in the middle of the courtyard. The killer must walk to the middle of the map before the first chase starts and cannot use lockers. Subsequent chases start the moment nightfall ends.",
+			"KillerNotes": "The survivor must start the chase from the bottom of the stairs of one of the two door frames while the killer touches the red circle in the middle of the courtyard. The Dredge must walk to the middle of the map before the first chase starts and cannot use lockers. Subsequent chases start the moment nightfall ends. The Dredge begins the chase by swinging and does not have to wait for the survivor to do so.",
 			"IsDisabled": false,
 			"Map": [
 				"34"
@@ -1804,7 +1811,7 @@
 		},
 		{
 			"Name": "The Singularity",
-			"KillerNotes": "The killer may not set up biopods before the first chase begins. Every survivor after the first chaser must have an EMP equipped.",
+			"KillerNotes": "The Singularity may not set up biopods before the first chase begins. Every survivor after the first chaser must have an EMP equipped, the first one cannot. The Singularity does not need to break any biopod after a chase has ended.",
 			"IsDisabled": false,
 			"Map": [
 				"8"
@@ -1816,7 +1823,10 @@
 				0
 			],
 			"AntiFacecampPermitted": false,
-			"KillerIndvPerkBans": [],
+			"KillerIndvPerkBans": [
+				"135",
+				"142"
+			],
 			"KillerComboPerkBans": [],
 			"SurvivorIndvPerkBans": [],
 			"SurvivorComboPerkBans": [],
@@ -2115,7 +2125,10 @@
 				0
 			],
 			"AntiFacecampPermitted": false,
-			"KillerIndvPerkBans": [],
+			"KillerIndvPerkBans": [
+				"135",
+				"142"
+			],
 			"KillerComboPerkBans": [],
 			"SurvivorIndvPerkBans": [],
 			"SurvivorComboPerkBans": [],
@@ -2281,7 +2294,7 @@
 		},
 		{
 			"Name": "The Animatronic",
-			"KillerNotes": "",
+			"KillerNotes": "Both the Animatronic and survivors may use doors.",
 			"IsDisabled": false,
 			"Map": [
 				"8"
