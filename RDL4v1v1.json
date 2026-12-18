@@ -1,41 +1,22 @@
 {
-	"Name": "RDL 4v1v1",
-	"Version": 1797545488,
+	"Name": "",
+	"Version": 1797628487,
 	"MaxPerkRepetition": 1,
-	"GlobalNotes": "Killers may only run 1 perk.\nSurvivors may only run 2 perks per build.",
+	"GlobalNotes": "",
 	"Tiers": [
 		{
 			"Name": "General",
-			"SurvivorIndvPerkBans": [
-				"43",
-				"303",
-				"76",
-				"112",
-				"260",
-				"124"
-			],
-			"KillerIndvPerkBans": [
-				"188",
-				"256",
-				"211",
-				"209",
-				"225",
-				"242"
-			],
+			"SurvivorIndvPerkBans": [],
+			"KillerIndvPerkBans": [],
 			"SurvivorComboPerkBans": [],
-			"KillerComboPerkBans": [
-				[
-					"159",
-					"226"
-				]
-			]
+			"KillerComboPerkBans": []
 		}
 	],
 	"KillerOverride": [
 		{
 			"Name": "The Trapper",
 			"KillerNotes": "",
-			"IsDisabled": true,
+			"IsDisabled": false,
 			"Map": [
 				0
 			],
@@ -88,7 +69,7 @@
 			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"33"
+				0
 			],
 			"BalanceTiers": [
 				0
@@ -107,10 +88,7 @@
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
 			"IndividualAddonBans": [],
-			"ItemWhitelist": [
-				0,
-				28
-			],
+			"ItemWhitelist": [],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
@@ -128,11 +106,7 @@
 					"Addons": []
 				},
 				"Map": {
-					"Addons": [
-						0,
-						1,
-						2
-					]
+					"Addons": []
 				},
 				"Fog Vial": {
 					"Addons": []
@@ -143,10 +117,10 @@
 		},
 		{
 			"Name": "The Hillbilly",
-			"KillerNotes": "The Hillbilly must wait for Overdrive to run out before starting any subsequent chase.",
+			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"7"
+				0
 			],
 			"BalanceTiers": [
 				0
@@ -154,7 +128,7 @@
 			"SurvivorBalanceTiers": [
 				0
 			],
-			"AntiFacecampPermitted": true,
+			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [],
 			"KillerComboPerkBans": [],
 			"SurvivorIndvPerkBans": [],
@@ -194,10 +168,10 @@
 		},
 		{
 			"Name": "The Nurse",
-			"KillerNotes": "The Nurse must blink once and enter fatigue after the survivor has started the chase by crouching.",
+			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"42"
+				0
 			],
 			"BalanceTiers": [
 				0
@@ -215,16 +189,8 @@
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
-			"IndividualAddonBans": [
-				78,
-				75,
-				70,
-				77
-			],
-			"ItemWhitelist": [
-				28,
-				0
-			],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
@@ -242,11 +208,7 @@
 					"Addons": []
 				},
 				"Map": {
-					"Addons": [
-						0,
-						1,
-						2
-					]
+					"Addons": []
 				},
 				"Fog Vial": {
 					"Addons": []
@@ -257,10 +219,10 @@
 		},
 		{
 			"Name": "The Shape",
-			"KillerNotes": "The Shape may not stalk survivors before the chase begins.",
+			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"54"
+				0
 			],
 			"BalanceTiers": [
 				0
@@ -278,13 +240,8 @@
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
-			"IndividualAddonBans": [
-				86
-			],
-			"ItemWhitelist": [
-				0,
-				28
-			],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
@@ -302,11 +259,7 @@
 					"Addons": []
 				},
 				"Map": {
-					"Addons": [
-						0,
-						1,
-						2
-					]
+					"Addons": []
 				},
 				"Fog Vial": {
 					"Addons": []
@@ -318,7 +271,7 @@
 		{
 			"Name": "The Hag",
 			"KillerNotes": "",
-			"IsDisabled": true,
+			"IsDisabled": false,
 			"Map": [
 				0
 			],
@@ -371,7 +324,7 @@
 			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"8"
+				0
 			],
 			"BalanceTiers": [
 				0
@@ -390,10 +343,7 @@
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
 			"IndividualAddonBans": [],
-			"ItemWhitelist": [
-				0,
-				28
-			],
+			"ItemWhitelist": [],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
@@ -411,11 +361,7 @@
 					"Addons": []
 				},
 				"Map": {
-					"Addons": [
-						0,
-						1,
-						2
-					]
+					"Addons": []
 				},
 				"Fog Vial": {
 					"Addons": []
@@ -429,69 +375,7 @@
 			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"8"
-			],
-			"BalanceTiers": [
 				0
-			],
-			"SurvivorBalanceTiers": [
-				0
-			],
-			"AntiFacecampPermitted": false,
-			"KillerIndvPerkBans": [],
-			"KillerComboPerkBans": [],
-			"SurvivorIndvPerkBans": [],
-			"SurvivorComboPerkBans": [],
-			"SurvivorWhitelistedPerks": [],
-			"SurvivorWhitelistedComboPerks": [],
-			"KillerWhitelistedPerks": [],
-			"KillerWhitelistedComboPerks": [],
-			"AddonTiersBanned": [],
-			"IndividualAddonBans": [
-				155,
-				158,
-				799
-			],
-			"ItemWhitelist": [
-				0,
-				28
-			],
-			"AddonWhitelist": {
-				"Firecracker": {
-					"Addons": []
-				},
-				"Flashlight": {
-					"Addons": []
-				},
-				"Med-Kit": {
-					"Addons": []
-				},
-				"Toolbox": {
-					"Addons": []
-				},
-				"Key": {
-					"Addons": []
-				},
-				"Map": {
-					"Addons": [
-						0,
-						1,
-						2
-					]
-				},
-				"Fog Vial": {
-					"Addons": []
-				}
-			},
-			"SurvivorOfferings": [],
-			"KillerOfferings": []
-		},
-		{
-			"Name": "The Cannibal",
-			"KillerNotes": "",
-			"IsDisabled": false,
-			"Map": [
-				"8"
 			],
 			"BalanceTiers": [
 				0
@@ -510,10 +394,7 @@
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
 			"IndividualAddonBans": [],
-			"ItemWhitelist": [
-				0,
-				28
-			],
+			"ItemWhitelist": [],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
@@ -531,11 +412,7 @@
 					"Addons": []
 				},
 				"Map": {
-					"Addons": [
-						0,
-						1,
-						2
-					]
+					"Addons": []
 				},
 				"Fog Vial": {
 					"Addons": []
@@ -545,11 +422,11 @@
 			"KillerOfferings": []
 		},
 		{
-			"Name": "The Nightmare",
-			"KillerNotes": "The Nightmare must put all survivors into Sleep before starting any chase. Survivors may use Alarm Clocks mid-chase.",
+			"Name": "The Cannibal",
+			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"33"
+				0
 			],
 			"BalanceTiers": [
 				0
@@ -567,13 +444,8 @@
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
-			"IndividualAddonBans": [
-				196
-			],
-			"ItemWhitelist": [
-				0,
-				28
-			],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
@@ -591,11 +463,58 @@
 					"Addons": []
 				},
 				"Map": {
-					"Addons": [
-						0,
-						1,
-						2
-					]
+					"Addons": []
+				},
+				"Fog Vial": {
+					"Addons": []
+				}
+			},
+			"SurvivorOfferings": [],
+			"KillerOfferings": []
+		},
+		{
+			"Name": "The Nightmare",
+			"KillerNotes": "",
+			"IsDisabled": false,
+			"Map": [
+				0
+			],
+			"BalanceTiers": [
+				0
+			],
+			"SurvivorBalanceTiers": [
+				0
+			],
+			"AntiFacecampPermitted": false,
+			"KillerIndvPerkBans": [],
+			"KillerComboPerkBans": [],
+			"SurvivorIndvPerkBans": [],
+			"SurvivorComboPerkBans": [],
+			"SurvivorWhitelistedPerks": [],
+			"SurvivorWhitelistedComboPerks": [],
+			"KillerWhitelistedPerks": [],
+			"KillerWhitelistedComboPerks": [],
+			"AddonTiersBanned": [],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
+			"AddonWhitelist": {
+				"Firecracker": {
+					"Addons": []
+				},
+				"Flashlight": {
+					"Addons": []
+				},
+				"Med-Kit": {
+					"Addons": []
+				},
+				"Toolbox": {
+					"Addons": []
+				},
+				"Key": {
+					"Addons": []
+				},
+				"Map": {
+					"Addons": []
 				},
 				"Fog Vial": {
 					"Addons": []
@@ -607,7 +526,7 @@
 		{
 			"Name": "The Pig",
 			"KillerNotes": "",
-			"IsDisabled": true,
+			"IsDisabled": false,
 			"Map": [
 				0
 			],
@@ -660,7 +579,7 @@
 			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"8"
+				0
 			],
 			"BalanceTiers": [
 				0
@@ -678,15 +597,8 @@
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
-			"IndividualAddonBans": [
-				235,
-				237,
-				238
-			],
-			"ItemWhitelist": [
-				0,
-				28
-			],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
@@ -704,11 +616,7 @@
 					"Addons": []
 				},
 				"Map": {
-					"Addons": [
-						0,
-						1,
-						2
-					]
+					"Addons": []
 				},
 				"Fog Vial": {
 					"Addons": []
@@ -722,7 +630,7 @@
 			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"8"
+				0
 			],
 			"BalanceTiers": [
 				0
@@ -731,33 +639,17 @@
 				0
 			],
 			"AntiFacecampPermitted": false,
-			"KillerIndvPerkBans": [
-				"135",
-				"142"
-			],
+			"KillerIndvPerkBans": [],
 			"KillerComboPerkBans": [],
-			"SurvivorIndvPerkBans": [
-				"58",
-				"63",
-				"78"
-			],
+			"SurvivorIndvPerkBans": [],
 			"SurvivorComboPerkBans": [],
 			"SurvivorWhitelistedPerks": [],
 			"SurvivorWhitelistedComboPerks": [],
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
-			"IndividualAddonBans": [
-				257,
-				256,
-				258,
-				254,
-				253
-			],
-			"ItemWhitelist": [
-				0,
-				28
-			],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
@@ -775,11 +667,7 @@
 					"Addons": []
 				},
 				"Map": {
-					"Addons": [
-						0,
-						1,
-						2
-					]
+					"Addons": []
 				},
 				"Fog Vial": {
 					"Addons": []
@@ -791,7 +679,7 @@
 		{
 			"Name": "The Legion",
 			"KillerNotes": "",
-			"IsDisabled": true,
+			"IsDisabled": false,
 			"Map": [
 				0
 			],
@@ -841,70 +729,10 @@
 		},
 		{
 			"Name": "The Plague",
-			"KillerNotes": "The Plague may not infect any tile or survivor before starting a chase. Any subsequent chase must not begin before all tiles lose infection. The Plague may make use of Corrupt Pools mid-chase. Survivors may cure mid-chase. If Corrupt Purge is active at the end of a chase, the Plague must wait for it to run out before any subsequent chase begins.",
+			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"42"
-			],
-			"BalanceTiers": [
 				0
-			],
-			"SurvivorBalanceTiers": [
-				0
-			],
-			"AntiFacecampPermitted": false,
-			"KillerIndvPerkBans": [],
-			"KillerComboPerkBans": [],
-			"SurvivorIndvPerkBans": [],
-			"SurvivorComboPerkBans": [],
-			"SurvivorWhitelistedPerks": [],
-			"SurvivorWhitelistedComboPerks": [],
-			"KillerWhitelistedPerks": [],
-			"KillerWhitelistedComboPerks": [],
-			"AddonTiersBanned": [],
-			"IndividualAddonBans": [
-				298
-			],
-			"ItemWhitelist": [
-				0,
-				28
-			],
-			"AddonWhitelist": {
-				"Firecracker": {
-					"Addons": []
-				},
-				"Flashlight": {
-					"Addons": []
-				},
-				"Med-Kit": {
-					"Addons": []
-				},
-				"Toolbox": {
-					"Addons": []
-				},
-				"Key": {
-					"Addons": []
-				},
-				"Map": {
-					"Addons": [
-						0,
-						1,
-						2
-					]
-				},
-				"Fog Vial": {
-					"Addons": []
-				}
-			},
-			"SurvivorOfferings": [],
-			"KillerOfferings": []
-		},
-		{
-			"Name": "The Ghost Face",
-			"KillerNotes": "The Ghost Face may not stalk any survivor before beginning a chase.",
-			"IsDisabled": false,
-			"Map": [
-				"20"
 			],
 			"BalanceTiers": [
 				0
@@ -923,10 +751,7 @@
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
 			"IndividualAddonBans": [],
-			"ItemWhitelist": [
-				0,
-				28
-			],
+			"ItemWhitelist": [],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
@@ -944,11 +769,58 @@
 					"Addons": []
 				},
 				"Map": {
-					"Addons": [
-						0,
-						1,
-						2
-					]
+					"Addons": []
+				},
+				"Fog Vial": {
+					"Addons": []
+				}
+			},
+			"SurvivorOfferings": [],
+			"KillerOfferings": []
+		},
+		{
+			"Name": "The Ghost Face",
+			"KillerNotes": "",
+			"IsDisabled": false,
+			"Map": [
+				0
+			],
+			"BalanceTiers": [
+				0
+			],
+			"SurvivorBalanceTiers": [
+				0
+			],
+			"AntiFacecampPermitted": false,
+			"KillerIndvPerkBans": [],
+			"KillerComboPerkBans": [],
+			"SurvivorIndvPerkBans": [],
+			"SurvivorComboPerkBans": [],
+			"SurvivorWhitelistedPerks": [],
+			"SurvivorWhitelistedComboPerks": [],
+			"KillerWhitelistedPerks": [],
+			"KillerWhitelistedComboPerks": [],
+			"AddonTiersBanned": [],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
+			"AddonWhitelist": {
+				"Firecracker": {
+					"Addons": []
+				},
+				"Flashlight": {
+					"Addons": []
+				},
+				"Med-Kit": {
+					"Addons": []
+				},
+				"Toolbox": {
+					"Addons": []
+				},
+				"Key": {
+					"Addons": []
+				},
+				"Map": {
+					"Addons": []
 				},
 				"Fog Vial": {
 					"Addons": []
@@ -962,7 +834,7 @@
 			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"54"
+				0
 			],
 			"BalanceTiers": [
 				0
@@ -981,10 +853,7 @@
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
 			"IndividualAddonBans": [],
-			"ItemWhitelist": [
-				0,
-				28
-			],
+			"ItemWhitelist": [],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
@@ -1002,11 +871,7 @@
 					"Addons": []
 				},
 				"Map": {
-					"Addons": [
-						0,
-						1,
-						2
-					]
+					"Addons": []
 				},
 				"Fog Vial": {
 					"Addons": []
@@ -1017,10 +882,10 @@
 		},
 		{
 			"Name": "The Oni",
-			"KillerNotes": "The Oni may keep all progress of his Blood Fury and carry it into any subsequent chase. If the Oni gets a down during Blood Fury, he may pick up the survivor at the end of the chase to keep his progress as well. The Oni may not wait for an unreasonable amount of time for his power to passively charge.",
+			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"12"
+				0
 			],
 			"BalanceTiers": [
 				0
@@ -1038,13 +903,8 @@
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
-			"IndividualAddonBans": [
-				357
-			],
-			"ItemWhitelist": [
-				28,
-				0
-			],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
@@ -1062,11 +922,7 @@
 					"Addons": []
 				},
 				"Map": {
-					"Addons": [
-						0,
-						1,
-						2
-					]
+					"Addons": []
 				},
 				"Fog Vial": {
 					"Addons": []
@@ -1080,7 +936,7 @@
 			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"4"
+				0
 			],
 			"BalanceTiers": [
 				0
@@ -1098,13 +954,8 @@
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
-			"IndividualAddonBans": [
-				377
-			],
-			"ItemWhitelist": [
-				0,
-				28
-			],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
@@ -1122,11 +973,7 @@
 					"Addons": []
 				},
 				"Map": {
-					"Addons": [
-						0,
-						1,
-						2
-					]
+					"Addons": []
 				},
 				"Fog Vial": {
 					"Addons": []
@@ -1138,7 +985,7 @@
 		{
 			"Name": "The Executioner",
 			"KillerNotes": "",
-			"IsDisabled": true,
+			"IsDisabled": false,
 			"Map": [
 				0
 			],
@@ -1188,77 +1035,10 @@
 		},
 		{
 			"Name": "The Blight",
-			"KillerNotes": "The Blight must bump once after the survivor crouches to start the chase.",
-			"IsDisabled": false,
-			"Map": [
-				"4"
-			],
-			"BalanceTiers": [
-				0
-			],
-			"SurvivorBalanceTiers": [
-				0
-			],
-			"AntiFacecampPermitted": false,
-			"KillerIndvPerkBans": [
-				"135",
-				"142",
-				"159"
-			],
-			"KillerComboPerkBans": [],
-			"SurvivorIndvPerkBans": [],
-			"SurvivorComboPerkBans": [],
-			"SurvivorWhitelistedPerks": [],
-			"SurvivorWhitelistedComboPerks": [],
-			"KillerWhitelistedPerks": [],
-			"KillerWhitelistedComboPerks": [],
-			"AddonTiersBanned": [],
-			"IndividualAddonBans": [
-				418,
-				416,
-				412,
-				410
-			],
-			"ItemWhitelist": [
-				0,
-				28
-			],
-			"AddonWhitelist": {
-				"Firecracker": {
-					"Addons": []
-				},
-				"Flashlight": {
-					"Addons": []
-				},
-				"Med-Kit": {
-					"Addons": []
-				},
-				"Toolbox": {
-					"Addons": []
-				},
-				"Key": {
-					"Addons": []
-				},
-				"Map": {
-					"Addons": [
-						0,
-						1,
-						2
-					]
-				},
-				"Fog Vial": {
-					"Addons": []
-				}
-			},
-			"SurvivorOfferings": [],
-			"KillerOfferings": []
-		},
-		{
-			"Name": "The Twins",
 			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"4"
+				0
 			],
 			"BalanceTiers": [
 				0
@@ -1276,13 +1056,8 @@
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
-			"IndividualAddonBans": [
-				438
-			],
-			"ItemWhitelist": [
-				0,
-				28
-			],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
@@ -1300,11 +1075,58 @@
 					"Addons": []
 				},
 				"Map": {
-					"Addons": [
-						0,
-						1,
-						2
-					]
+					"Addons": []
+				},
+				"Fog Vial": {
+					"Addons": []
+				}
+			},
+			"SurvivorOfferings": [],
+			"KillerOfferings": []
+		},
+		{
+			"Name": "The Twins",
+			"KillerNotes": "",
+			"IsDisabled": false,
+			"Map": [
+				0
+			],
+			"BalanceTiers": [
+				0
+			],
+			"SurvivorBalanceTiers": [
+				0
+			],
+			"AntiFacecampPermitted": false,
+			"KillerIndvPerkBans": [],
+			"KillerComboPerkBans": [],
+			"SurvivorIndvPerkBans": [],
+			"SurvivorComboPerkBans": [],
+			"SurvivorWhitelistedPerks": [],
+			"SurvivorWhitelistedComboPerks": [],
+			"KillerWhitelistedPerks": [],
+			"KillerWhitelistedComboPerks": [],
+			"AddonTiersBanned": [],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
+			"AddonWhitelist": {
+				"Firecracker": {
+					"Addons": []
+				},
+				"Flashlight": {
+					"Addons": []
+				},
+				"Med-Kit": {
+					"Addons": []
+				},
+				"Toolbox": {
+					"Addons": []
+				},
+				"Key": {
+					"Addons": []
+				},
+				"Map": {
+					"Addons": []
 				},
 				"Fog Vial": {
 					"Addons": []
@@ -1316,7 +1138,7 @@
 		{
 			"Name": "The Trickster",
 			"KillerNotes": "",
-			"IsDisabled": true,
+			"IsDisabled": false,
 			"Map": [
 				0
 			],
@@ -1367,7 +1189,7 @@
 		{
 			"Name": "The Nemesis",
 			"KillerNotes": "",
-			"IsDisabled": true,
+			"IsDisabled": false,
 			"Map": [
 				0
 			],
@@ -1417,10 +1239,10 @@
 		},
 		{
 			"Name": "The Cenobite",
-			"KillerNotes": "The fourth chaser must pick up the box at the beginning of the trial and hold onto it until it is their turn, then solve the box before starting their chase.",
+			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"54"
+				0
 			],
 			"BalanceTiers": [
 				0
@@ -1438,13 +1260,8 @@
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
-			"IndividualAddonBans": [
-				498
-			],
-			"ItemWhitelist": [
-				0,
-				28
-			],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
@@ -1462,11 +1279,7 @@
 					"Addons": []
 				},
 				"Map": {
-					"Addons": [
-						0,
-						1,
-						2
-					]
+					"Addons": []
 				},
 				"Fog Vial": {
 					"Addons": []
@@ -1477,10 +1290,10 @@
 		},
 		{
 			"Name": "The Artist",
-			"KillerNotes": "The Artist may not place down Crows before starting a chase.",
+			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"5"
+				0
 			],
 			"BalanceTiers": [
 				0
@@ -1498,12 +1311,7 @@
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
-			"IndividualAddonBans": [
-				518,
-				515,
-				504,
-				510
-			],
+			"IndividualAddonBans": [],
 			"ItemWhitelist": [],
 			"AddonWhitelist": {
 				"Firecracker": {
@@ -1534,7 +1342,7 @@
 		{
 			"Name": "The Onryo",
 			"KillerNotes": "",
-			"IsDisabled": true,
+			"IsDisabled": false,
 			"Map": [
 				0
 			],
@@ -1584,10 +1392,10 @@
 		},
 		{
 			"Name": "The Dredge",
-			"KillerNotes": "The survivor must start the chase from the bottom of the stairs of one of the two door frames while the killer touches the red circle in the middle of the courtyard. The Dredge must walk to the middle of the map before the first chase starts and cannot use lockers. Subsequent chases start the moment nightfall ends. The Dredge begins the chase by swinging and does not have to wait for the survivor to do so.",
+			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"34"
+				0
 			],
 			"BalanceTiers": [
 				0
@@ -1605,17 +1413,8 @@
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
-			"IndividualAddonBans": [
-				557,
-				558,
-				555,
-				554,
-				548
-			],
-			"ItemWhitelist": [
-				0,
-				28
-			],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
@@ -1633,11 +1432,7 @@
 					"Addons": []
 				},
 				"Map": {
-					"Addons": [
-						0,
-						1,
-						2
-					]
+					"Addons": []
 				},
 				"Fog Vial": {
 					"Addons": []
@@ -1651,7 +1446,7 @@
 			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"42"
+				0
 			],
 			"BalanceTiers": [
 				0
@@ -1669,14 +1464,8 @@
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
-			"IndividualAddonBans": [
-				577,
-				578
-			],
-			"ItemWhitelist": [
-				0,
-				28
-			],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
@@ -1694,11 +1483,7 @@
 					"Addons": []
 				},
 				"Map": {
-					"Addons": [
-						0,
-						1,
-						2
-					]
+					"Addons": []
 				},
 				"Fog Vial": {
 					"Addons": []
@@ -1710,7 +1495,7 @@
 		{
 			"Name": "The Knight",
 			"KillerNotes": "",
-			"IsDisabled": true,
+			"IsDisabled": false,
 			"Map": [
 				0
 			],
@@ -1761,7 +1546,7 @@
 		{
 			"Name": "The Skull Merchant",
 			"KillerNotes": "",
-			"IsDisabled": true,
+			"IsDisabled": false,
 			"Map": [
 				0
 			],
@@ -1811,10 +1596,10 @@
 		},
 		{
 			"Name": "The Singularity",
-			"KillerNotes": "The Singularity may not set up biopods before the first chase begins. Every survivor after the first chaser must have an EMP equipped, the first one cannot. The Singularity does not need to break any biopod after a chase has ended.",
+			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"8"
+				0
 			],
 			"BalanceTiers": [
 				0
@@ -1823,10 +1608,7 @@
 				0
 			],
 			"AntiFacecampPermitted": false,
-			"KillerIndvPerkBans": [
-				"135",
-				"142"
-			],
+			"KillerIndvPerkBans": [],
 			"KillerComboPerkBans": [],
 			"SurvivorIndvPerkBans": [],
 			"SurvivorComboPerkBans": [],
@@ -1835,15 +1617,8 @@
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
-			"IndividualAddonBans": [
-				638,
-				637,
-				628
-			],
-			"ItemWhitelist": [
-				0,
-				28
-			],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
@@ -1861,11 +1636,7 @@
 					"Addons": []
 				},
 				"Map": {
-					"Addons": [
-						0,
-						1,
-						2
-					]
+					"Addons": []
 				},
 				"Fog Vial": {
 					"Addons": []
@@ -1877,7 +1648,7 @@
 		{
 			"Name": "The Xenomorph",
 			"KillerNotes": "",
-			"IsDisabled": true,
+			"IsDisabled": false,
 			"Map": [
 				0
 			],
@@ -1930,7 +1701,7 @@
 			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"33"
+				0
 			],
 			"BalanceTiers": [
 				0
@@ -1948,14 +1719,8 @@
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
-			"IndividualAddonBans": [
-				678,
-				674
-			],
-			"ItemWhitelist": [
-				0,
-				28
-			],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
@@ -1973,11 +1738,7 @@
 					"Addons": []
 				},
 				"Map": {
-					"Addons": [
-						0,
-						1,
-						2
-					]
+					"Addons": []
 				},
 				"Fog Vial": {
 					"Addons": []
@@ -1988,10 +1749,10 @@
 		},
 		{
 			"Name": "The Unknown",
-			"KillerNotes": "The Unknown may not fear any survivor before a chase begins.",
+			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"8"
+				0
 			],
 			"BalanceTiers": [
 				0
@@ -2009,15 +1770,8 @@
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
-			"IndividualAddonBans": [
-				698,
-				693,
-				689
-			],
-			"ItemWhitelist": [
-				0,
-				28
-			],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
@@ -2035,11 +1789,7 @@
 					"Addons": []
 				},
 				"Map": {
-					"Addons": [
-						0,
-						1,
-						2
-					]
+					"Addons": []
 				},
 				"Fog Vial": {
 					"Addons": []
@@ -2050,10 +1800,10 @@
 		},
 		{
 			"Name": "The Lich",
-			"KillerNotes": "Survivors may loot Lich chests mid-chase.",
+			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"49"
+				0
 			],
 			"BalanceTiers": [
 				0
@@ -2071,16 +1821,8 @@
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
-			"IndividualAddonBans": [
-				717,
-				718,
-				716,
-				712
-			],
-			"ItemWhitelist": [
-				0,
-				28
-			],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
@@ -2098,11 +1840,7 @@
 					"Addons": []
 				},
 				"Map": {
-					"Addons": [
-						0,
-						1,
-						2
-					]
+					"Addons": []
 				},
 				"Fog Vial": {
 					"Addons": []
@@ -2116,7 +1854,7 @@
 			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"9"
+				0
 			],
 			"BalanceTiers": [
 				0
@@ -2125,10 +1863,7 @@
 				0
 			],
 			"AntiFacecampPermitted": false,
-			"KillerIndvPerkBans": [
-				"135",
-				"142"
-			],
+			"KillerIndvPerkBans": [],
 			"KillerComboPerkBans": [],
 			"SurvivorIndvPerkBans": [],
 			"SurvivorComboPerkBans": [],
@@ -2137,15 +1872,8 @@
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
-			"IndividualAddonBans": [
-				738,
-				735,
-				736
-			],
-			"ItemWhitelist": [
-				0,
-				28
-			],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
@@ -2163,11 +1891,7 @@
 					"Addons": []
 				},
 				"Map": {
-					"Addons": [
-						0,
-						1,
-						2
-					]
+					"Addons": []
 				},
 				"Fog Vial": {
 					"Addons": []
@@ -2181,7 +1905,7 @@
 			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"0"
+				0
 			],
 			"BalanceTiers": [
 				0
@@ -2199,14 +1923,8 @@
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
-			"IndividualAddonBans": [
-				758,
-				751
-			],
-			"ItemWhitelist": [
-				0,
-				28
-			],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
@@ -2224,11 +1942,7 @@
 					"Addons": []
 				},
 				"Map": {
-					"Addons": [
-						0,
-						1,
-						2
-					]
+					"Addons": []
 				},
 				"Fog Vial": {
 					"Addons": []
@@ -2239,10 +1953,10 @@
 		},
 		{
 			"Name": "The Ghoul",
-			"KillerNotes": "The Ghoul must wait for Enraged Mode to run out before starting any subsequent chase.",
+			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"49"
+				0
 			],
 			"BalanceTiers": [
 				0
@@ -2260,11 +1974,7 @@
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
-			"IndividualAddonBans": [
-				776,
-				775,
-				773
-			],
+			"IndividualAddonBans": [],
 			"ItemWhitelist": [],
 			"AddonWhitelist": {
 				"Firecracker": {
@@ -2294,10 +2004,10 @@
 		},
 		{
 			"Name": "The Animatronic",
-			"KillerNotes": "Both the Animatronic and survivors may use doors.",
+			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"8"
+				0
 			],
 			"BalanceTiers": [
 				0
@@ -2315,13 +2025,8 @@
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
-			"IndividualAddonBans": [
-				789
-			],
-			"ItemWhitelist": [
-				0,
-				28
-			],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
@@ -2339,11 +2044,7 @@
 					"Addons": []
 				},
 				"Map": {
-					"Addons": [
-						0,
-						1,
-						2
-					]
+					"Addons": []
 				},
 				"Fog Vial": {
 					"Addons": []
@@ -2357,7 +2058,7 @@
 			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"2"
+				0
 			],
 			"BalanceTiers": [
 				0
@@ -2375,14 +2076,8 @@
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
-			"IndividualAddonBans": [
-				817,
-				818
-			],
-			"ItemWhitelist": [
-				0,
-				28
-			],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
@@ -2400,11 +2095,7 @@
 					"Addons": []
 				},
 				"Map": {
-					"Addons": [
-						0,
-						1,
-						2
-					]
+					"Addons": []
 				},
 				"Fog Vial": {
 					"Addons": []
@@ -2416,7 +2107,7 @@
 		{
 			"Name": "The First",
 			"KillerNotes": "",
-			"IsDisabled": true,
+			"IsDisabled": false,
 			"Map": [
 				0
 			],
@@ -2466,10 +2157,10 @@
 		},
 		{
 			"Name": "The Slasher",
-			"KillerNotes": "The Slasher must start the chase without a spike.",
+			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"47"
+				0
 			],
 			"BalanceTiers": [
 				0
@@ -2487,16 +2178,8 @@
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
-			"IndividualAddonBans": [
-				858,
-				857,
-				852,
-				846
-			],
-			"ItemWhitelist": [
-				0,
-				28
-			],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
@@ -2514,11 +2197,7 @@
 					"Addons": []
 				},
 				"Map": {
-					"Addons": [
-						0,
-						1,
-						2
-					]
+					"Addons": []
 				},
 				"Fog Vial": {
 					"Addons": []
@@ -2530,7 +2209,7 @@
 		{
 			"Name": "The Judgment",
 			"KillerNotes": "",
-			"IsDisabled": true,
+			"IsDisabled": false,
 			"Map": [
 				0
 			],
@@ -2580,10 +2259,10 @@
 		},
 		{
 			"Name": "The Terrifier",
-			"KillerNotes": "The Terrifier may not start a chase with a Toy already equipped.",
+			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"54"
+				0
 			],
 			"BalanceTiers": [
 				0
@@ -2601,13 +2280,8 @@
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
-			"IndividualAddonBans": [
-				888
-			],
-			"ItemWhitelist": [
-				0,
-				28
-			],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
@@ -2625,11 +2299,7 @@
 					"Addons": []
 				},
 				"Map": {
-					"Addons": [
-						0,
-						1,
-						2
-					]
+					"Addons": []
 				},
 				"Fog Vial": {
 					"Addons": []
