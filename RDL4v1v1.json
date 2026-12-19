@@ -1,6 +1,6 @@
 {
 	"Name": "RDL 4v1v1",
-	"Version": 1797630715,
+	"Version": 1797680166,
 	"MaxPerkRepetition": 1,
 	"GlobalNotes": "Killers may only run 1 perk.\nSurvivors may only run 2 perks per build.",
 	"Tiers": [
@@ -392,7 +392,7 @@
 		},
 		{
 			"Name": "The Doctor",
-			"KillerNotes": "",
+			"KillerNotes": "The Doctor may not use his Static Blast ability.\n",
 			"IsDisabled": false,
 			"Map": [
 				"8"
@@ -588,7 +588,7 @@
 		},
 		{
 			"Name": "The Nightmare",
-			"KillerNotes": "The Nightmare must put all survivors into Sleep before starting any chase. Survivors may use Alarm Clocks mid-chase.",
+			"KillerNotes": "The Nightmare must put any survivor to Sleep before any chase can begin. No Dream Pallet may be set up while outside of a chase. Placed pallets need not be destroyed before starting any subsequent chase. The Dream Projection may be used in chase. Survivors may use Alarm-Clocks mid-chase.",
 			"IsDisabled": false,
 			"Map": [
 				"33"
@@ -1357,7 +1357,7 @@
 		},
 		{
 			"Name": "The Twins",
-			"KillerNotes": "",
+			"KillerNotes": "The Twins must recall Victor before starting any subsequent chase.",
 			"IsDisabled": false,
 			"Map": [
 				"4"
@@ -1525,7 +1525,7 @@
 		},
 		{
 			"Name": "The Cenobite",
-			"KillerNotes": "The fourth chaser must pick up the box at the beginning of the trial and hold onto it until it is their turn, then solve the box before starting their chase.",
+			"KillerNotes": "The fourth chaser must pick up the Lament Configuration at the beginning of the trial and hold onto it until it is their turn, then solve it before starting their chase. \nSaid fourth survivor must be decided at the start of the trial.",
 			"IsDisabled": false,
 			"Map": [
 				"54"
@@ -2137,7 +2137,7 @@
 		},
 		{
 			"Name": "The Unknown",
-			"KillerNotes": "The Unknown may not fear any survivor before a chase begins.",
+			"KillerNotes": "The Unknown may not fear any survivor before a chase begins. He is allowed to teleport to his Hallucinations.\nHallucinations inside and immediately around the shack may be dispelled by survivors before starting any subsequent chase.",
 			"IsDisabled": false,
 			"Map": [
 				"8"
@@ -2473,7 +2473,7 @@
 		},
 		{
 			"Name": "The Animatronic",
-			"KillerNotes": "Both the Animatronic and survivors may use doors.",
+			"KillerNotes": "Both the Animatronic and survivors may use Security Doors. The Fire Axe may not be thrown before initiating a chase and has to be reclaimed. ",
 			"IsDisabled": false,
 			"Map": [
 				"8"
