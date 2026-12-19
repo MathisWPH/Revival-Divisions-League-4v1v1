@@ -1,6 +1,6 @@
 {
 	"Name": "RDL 4v1v1",
-	"Version": 1797680298,
+	"Version": 1797715450,
 	"MaxPerkRepetition": 1,
 	"GlobalNotes": "Killers may only run 1 perk.\nSurvivors may only run 2 perks per build.",
 	"Tiers": [
@@ -8,14 +8,24 @@
 			"Name": "General",
 			"SurvivorIndvPerkBans": [
 				"43",
-				"303",
+				"274",
+				"66",
+				"269",
 				"76",
 				"112",
 				"260",
 				"124"
 			],
 			"KillerIndvPerkBans": [
+				"155",
+				"167",
+				"169",
+				"171",
+				"172",
+				"277",
+				"186",
 				"188",
+				"194",
 				"256",
 				"211",
 				"209",
@@ -23,12 +33,7 @@
 				"242"
 			],
 			"SurvivorComboPerkBans": [],
-			"KillerComboPerkBans": [
-				[
-					"159",
-					"226"
-				]
-			]
+			"KillerComboPerkBans": []
 		}
 	],
 	"KillerOverride": [
