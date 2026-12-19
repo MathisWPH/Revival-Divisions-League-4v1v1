@@ -1,6 +1,6 @@
 {
 	"Name": "RDL 4v1v1",
-	"Version": 1797680166,
+	"Version": 1797680298,
 	"MaxPerkRepetition": 1,
 	"GlobalNotes": "Killers may only run 1 perk.\nSurvivors may only run 2 perks per build.",
 	"Tiers": [
@@ -206,7 +206,7 @@
 		},
 		{
 			"Name": "The Nurse",
-			"KillerNotes": "The Nurse must blink once and enter fatigue after the survivor has started the chase by crouching.",
+			"KillerNotes": "The Nurse must blink once and enter fatigue after the survivor has started the chase.",
 			"IsDisabled": false,
 			"Map": [
 				"42"
