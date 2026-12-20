@@ -1,6 +1,6 @@
 {
 	"Name": "RDL 4v1v1",
-	"Version": 1797766838,
+	"Version": 1797769094,
 	"MaxPerkRepetition": 1,
 	"GlobalNotes": "Killers may only run 1 perk.\nSurvivors may only run 2 perks per build.",
 	"Tiers": [
@@ -10,7 +10,6 @@
 				"43",
 				"274",
 				"66",
-				"67",
 				"269",
 				"76",
 				"112",
@@ -2444,7 +2443,10 @@
 				775,
 				773
 			],
-			"ItemWhitelist": [],
+			"ItemWhitelist": [
+				0,
+				28
+			],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
@@ -2462,7 +2464,11 @@
 					"Addons": []
 				},
 				"Map": {
-					"Addons": []
+					"Addons": [
+						0,
+						1,
+						2
+					]
 				},
 				"Fog Vial": {
 					"Addons": []
